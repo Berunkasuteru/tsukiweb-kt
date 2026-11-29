@@ -1196,7 +1196,7 @@
           "Tohno Akiha.",
           "　Cumpleaños: 22 de Septiembre.",
           "　Tipo de sangre: A.",
-          "　Altura/Peso: 160m/45kg.",
+          "　Altura/Peso: 1.60m/45kg.",
           "　Medidas: 73/57/79."
         ],
         "fg": "msg/ran_t03"
@@ -1648,7 +1648,7 @@
       },
       {
         "text": [
-          "Originalmente, Shiki se volvía un delicuente tras ser capaz de ver la muerte…\"mov $msgline1,\""
+          "Originalmente, Shiki se volvía un delicuente tras ser capaz de ver la muerte…"
         ]
       },
       {
@@ -1745,7 +1745,7 @@
       },
       {
         "text": [
-          " 27 Dead Apostle Ancestors Series",
+          " La serie de los 27 Apóstoles Muertos",
           "　１３／？？？？",
           "　Su existencia sólo es un rumor. Tatari, la maldición.",
           "　Intento hacer de ella un fenómeno, pero esta se acabó."
