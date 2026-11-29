@@ -31,6 +31,7 @@ function kt_raw_fixes(text) {
         .replace(/^us temblores de repente/m, '`Sus temblores de repente')
         .replace('` `"Haha---', '`"Haha---')
         .replace(/^gosub \*true_staffroll\r?\n(?=\*se523)/m, '')
+        .replace('|"mov $msgline1,""', '|":mov $msgline1,""')
         .replaceAll(/[｡ｧｨｩｪｫｯｱｲｳｴｵｷｿﾃﾚ|]/g, c => char_swaps[c])
     return text;
 }
@@ -63,8 +64,20 @@ const eroskip_pages = {
     s546: [[5, 69]],
 }
 
+/**
+ * Make changes to a line of a daily message.
+ * @param {string} line text line of a daily message
+ * @returns {string} the changed line
+ */
+function kt_daily_message_fixes(line) {
+    return line
+        .replace("Altura/Peso: 160m", "Altura/Peso: 1.60m")
+        .replace("27 Dead Apostle Ancestors Series", "La serie de los 27 Apóstoles Muertos")
+}
+
 export {
     kt_raw_fixes,
+    kt_daily_message_fixes,
     block_fixes,
     eroskip_pages,
 }

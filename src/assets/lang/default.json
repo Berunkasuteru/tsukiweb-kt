@@ -210,11 +210,8 @@
       "sos_06": "#000000$b`[right][size=1.5em][color=white][font=serif][shadow=#222732,0.15em]/4`",
       "ssb_01": "#000000$c`[center][color=black]The Tohno Family Con Game`"
     },
-    "thumb": {
-      "": "./jp/images_thumb/%0"
-    },
-    "src": {
-      "": "./jp/images/%0"
+    "dir": {
+      "": "./jp/"
     }
   },
   "audio": {

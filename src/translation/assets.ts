@@ -83,34 +83,15 @@ export function imageSrc(img: string, res: ResolutionId = "src"): string {
   if (typeof imported === 'string') return imported
 
   const [dir, name] = splitFirst(img, '/')
-  let srcTemplate: string
-  if (dir == 'word' && Object.hasOwn(strings.images.words, name!)) {
-    srcTemplate = strings.images.words[name!]
-  } else {
-    const root = strings.images[res]
+  if (dir == 'word' && Object.hasOwn(strings.images.words, name!))
+    return strings.images.words[name!]
+  if (!name)
+    throw Error(`Unimplemented image format ${img}`)
 
-    if (Object.hasOwn(root, img)) {
-      srcTemplate = root[img as keyof typeof root]
-    } else {
-      if (!name)
-        throw Error(`Unimplemented image format ${img}`)
-      if (Object.hasOwn(root, dir)) {
-        const parent = root[dir as keyof typeof root] as any as Record<string, string>
-        srcTemplate = Object.hasOwn(parent, name) ? parent[name as keyof typeof parent] : parent[""]
-      } else {
-        srcTemplate = root[""]
-      }
-    }
-  }
-
-  if (srcTemplate.startsWith('#'))
-    return srcTemplate
-
-  const replaced = srcTemplate
-    .replace('%0', img)
-    .replace('%1', dir)
-    .replace('%2', name || "")
-  return assetPath(`${replaced}.${imageFormat}`)
+  const dirs = strings.images.dir
+  const langDir = Object.hasOwn(dirs, img) ? dirs[img] : dirs[""]
+  const folder = res == 'thumb' ? 'images_thumb' : 'images'
+  return assetPath(`${langDir}${folder}/${img}.${imageFormat}`)
 }
 
 /**
