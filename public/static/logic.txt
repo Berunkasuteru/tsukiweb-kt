@@ -168,7 +168,7 @@ goto *s20
 *s20_end
 goto *f21
 *f21
-if (%flgO>=1 && %flgQ>=1) goto *f401
+if (%flgO || %flgQ) goto *f401
 goto *f22
 *f22
 goto *s22

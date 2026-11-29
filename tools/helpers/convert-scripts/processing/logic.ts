@@ -120,7 +120,7 @@ function getBlockProps(
 	if (isLogicLabel(label)) {
 		switch (label) {
 			case 'f21' : tokenFixes.push(t=> {
-					if (t instanceof ConditionToken && (t.command as CommandToken).args[0] == 'f401')
+					if (t instanceof ConditionToken && (t.command as CommandToken).args[0] == '*f401')
 						t.condition = "%flgO || %flgQ"
 				})
 				break
