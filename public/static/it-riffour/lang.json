@@ -137,6 +137,7 @@
     "quick-save": "Quick Save",
     "local-storage-warning": "Savefiles and settings are stored locally in the web browser, and might get deleted by the browser after a delay of inactivity. Regularly export your data.",
     "local-storage-last-export": "Last full data export date: %0",
+    "progress-discard": "Discard progress?",
     "progress-new": "Start from scratch",
     "progress-start-hint": "Choose a progression to start a new loop from.",
     "progress-save-hint": "Choose where to save this loop's progress."
@@ -147,7 +148,7 @@
     "skip-prompt": "Do you want to skip it?",
     "toast-qsave": "Progress has been saved",
     "toast-qload": "Progress restored",
-    "toast-load": "Progress restored",
+    "toast-load-success": "Your data has been loaded",
     "toast-save-fail": "Could not save progress",
     "toast-load-fail": "Could not restore progress",
     "toast-autoplay-stop": "Auto-play stopped"

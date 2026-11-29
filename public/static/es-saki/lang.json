@@ -137,7 +137,7 @@
     "quick-save": "Guardado rápido",
     "local-storage-warning": "Las partidas guardadas y las configuraciones se almacenan localmente en el navegador y podrían eliminarse tras un período de inactividad. Exporta tus datos regularmente.",
     "local-storage-last-export": "Última exportación completa de datos: %0",
-    "progress-discard": "Discard progress ?",
+    "progress-discard": "Discard progress?",
     "progress-new": "Start from scratch",
     "progress-start-hint": "Choose a progression to start a new loop from.",
     "progress-save-hint": "Choose where to save this loop's progress."
