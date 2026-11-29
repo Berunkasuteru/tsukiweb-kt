@@ -17,7 +17,22 @@
       "tachi/osiete": "./",
       "tachi/osiete_b": "./",
       "bg/ima_27a": "./",
-      "bg/ima_27b": "./"
+      "bg/ima_27b": "./",
+      "msg/ran_t01": "./",
+      "msg/ran_t02": "./",
+      "msg/ran_t03": "./",
+      "msg/ran_t04": "./",
+      "msg/ran_t05": "./",
+      "msg/ran_t06": "./",
+      "msg/ran_t07": "./",
+      "msg/ran_t08": "./",
+      "msg/ran_t09": "./",
+      "msg/ran_t10": "./",
+      "word/ganba_01": "./",
+      "word/sos_01": "./",
+      "word/ssa_01": "./",
+      "word/ssc_01": "./",
+      "word/sss_01": "./"
     }
   },
   "scenario": {
