@@ -1,6 +1,6 @@
 import defaultStrings from "../assets/lang/default.json"
 import { settings } from "../engine/settings"
-import { ImageRedirect, ResolutionId, TextImage } from "@tsukiweb/common/translation/lang"
+import { ImageRedirect, TextImage } from "@tsukiweb/common/translation/lang"
 import { PartialRecord } from "@tsukiweb/common/types"
 import { APP_VERSION, SCENE_ATTRS } from "app/utils/constants";
 import { LabelName } from "app/utils/types";
@@ -22,7 +22,8 @@ type StringsTypeBase = {
     "redirected-images": Record<string, string|ImageRedirect<string>>
     "word-subtitles": Record<string, string>
     "words": Record<string, string>
-  } & Record<ResolutionId, Record<string, string>>
+    "dir": Record<string, string>
+  }
   choices: PartialRecord<LabelName, string[]>
   "daily-messages": {
     random: DailyMessageEntry[]
@@ -56,8 +57,7 @@ export const {
   optionalPaths: [
     "images.words",
     "images.word-subtitles",
-    "images.thumb",
-    "images.src",
+    "images.dir",
     "audio",
   ],
   storagePrefix: "kt_"
