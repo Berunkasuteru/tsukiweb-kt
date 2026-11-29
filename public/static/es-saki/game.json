@@ -1,253 +1,5 @@
 {
   "scripts-dir": "./scenes",
-  "choices": {
-    "s2": [
-      "1. Iré a la escuela.",
-      "2. Permaneceré en la mansión."
-    ],
-    "s3": [
-      "1. Iré al apartamento de Arcueid.",
-      "2. Iré al apartamento de Ciel-senpai.",
-      "3. Iré directo a la escuela.",
-      "4. ¿Quizás, invadiré la casa de Inui?"
-    ],
-    "s4": [
-      "1. Pacíficamente iré a la escuela.",
-      "2. Platicaré un poco más con Arcueid."
-    ],
-    "s5": [
-      "1. ... No debo dejarme llevar.",
-      "2. ... Quiero dejarme llevar."
-    ],
-    "s11": [
-      "1. Ir a la escuela con Akiha.",
-      "2. Ir a la escuela solo."
-    ],
-    "s15": [
-      "1. Pasaré por el Club de la Ceremonia del Té.",
-      "2. Ir directo a clases.",
-      "3. ¿Quizás, iré al patio?"
-    ],
-    "s22": [
-      "1. comer en la cafeteria!",
-      "2. tomar algo de Senpai en la habitación del té!",
-      "3. comer pacíficamente en el patio!"
-    ],
-    "s260": [
-      "1. comer en la cafeteria!",
-      "2. tomar algo de Senpai en la habitación del té!",
-      "3. comer pacificamente en el patio!"
-    ],
-    "s29": [
-      "1. Yo comeré el almuerzo con Akiha.",
-      "2. Yo comeré el almuerzo solo."
-    ],
-    "s39": [
-      "1. No entraré a la clase.",
-      "2. Entraré a la clase."
-    ],
-    "s43": [
-      "1. Pasar por la Habitación de la Ceremonia del Té.",
-      "2. Permanecer en el salón.",
-      "3. Ir directo a casa.",
-      "4. Salir a las calles."
-    ],
-    "s51": [
-      "1. Ir a casa con Akiha.",
-      "2. Ir a casa solo."
-    ],
-    "s53": [
-      "1. Permanecer en mi habitación.",
-      "2. Ir a la habitación de Akiha.",
-      "3. Platicar con Hisui.",
-      "4. Ir a la habitación de Kohaku-san."
-    ],
-    "s56": [
-      "1. ... Olvídalo... Moriré si no actuo precavidamente.",
-      "2. ... Sólo un poco no dolerá, ¿o sí?"
-    ],
-    "s248": [
-      "1. Los casos de asesinato que han estado sucediendo.",
-      "2. Las alucinaciones del fin del mundo.",
-      "3. Algo que estoy olvidando.",
-      "4. La exterminación del gato demonio en el edificio separado.",
-      "5. Dar un paseo en las calles nocturnas.",
-      "6. ... ¿Eh? ¿Otro sueño?"
-    ],
-    "s250": [
-      "1. Debe ser Arcueid.",
-      "2. Será Ciel-senpai.",
-      "3. Posiblemente sea Akiha.",
-      "4. ¿Acaso será Hisui?",
-      "5. Quizás es Kohaku-san.",
-      "6. ... por alguna razón aquella chica pasa por mi mente.",
-      "7. ¿Podrían ser Kohaku-san y Hisui?"
-    ],
-    "s401": [
-      "1. Es sólo otro día.",
-      "2. No, ¡es el día del festival cultural!",
-      "3. Es cierto... ¿el festival deportivo?"
-    ],
-    "s223": [
-      "1. El Abrumador Salón de Té 'Golpe Bajo.'",
-      "2. La Renta de Disfraces y Fotografía 'Marble Phantasm.'",
-      "3. La Misteriosa Sala de Cine 'Planetario.'"
-    ],
-    "s227": [
-      "1. Cuarto piso, salones de primer año.",
-      "2. Tercer piso, salones de segundo año.",
-      "3. Segundo piso, salones de tercer año."
-    ],
-    "s231": [
-      "1. ¡Debo ayudar a la clase!",
-      "2. De todas maneras, por ahora daré un paseo."
-    ],
-    "s91": [
-      "1. Será mejor que descanse en mi habitación.",
-      "2. Iré al bosque Nanaya.",
-      "3. Iré a la habitación de Akiha.",
-      "4. Quizás le ayudaré a Hisui.",
-      "5. Iré a ver a Kohaku-san.",
-      "6. Iré a asolearme al patio.",
-      "7. Iré a tomar el sol en el edificio separado.",
-      "8. Estoy aburrido de la mansión. ¡saldré afuera!"
-    ],
-    "s96": [
-      "1. ¡Aprovechar esta oportunidad!",
-      "2. ¡¿Esta oportunidad será la adecuada[line=4]?!"
-    ],
-    "s505": [
-      "1. ¡Atacar desde la sombra del árbol que cae......!",
-      "2. ¡¿Esta oportunidad será la adecuada[line=4]?!"
-    ],
-    "s507": [
-      "1. ¡...... tomar su cuello......!",
-      "2. ¡¿Esta oportunidad será la adecuada[line=4]?!"
-    ],
-    "s98": [
-      "1. ¡La siesta de Akiha tiene que terminar!",
-      "2. Momento... no es buena idea interrumpir una siesta."
-    ],
-    "s307": [
-      "1. ...... miro la sangre de mi dedo.",
-      "2. ...... niego con la cabeza con inquietud."
-    ],
-    "s113": [
-      "1. Dormir en mi habitación.",
-      "2. Ir a la habitación de Akiha.",
-      "3. Buscar a Hisui.",
-      "4. Ayudar a Kohaku-san.",
-      "5. Ir al edificio separado.",
-      "6. ¿Qué habrá en la habitación de Makihisa?"
-    ],
-    "s118": [
-      "1. ¡Ir por ello!",
-      "2. ¿Quizás no deba hacerlo...?"
-    ],
-    "s140": [
-      "1. ¡Comeré afuera!",
-      "2. Cenar en la mansión es más que suficiente."
-    ],
-    "s145": [
-      "1. El Restaurante Hindú Mesías.",
-      "2. Al Restaurante Móvil Chino Mark II.",
-      "3. Barbacoa en el Dai Teito del pueblo vecino."
-    ],
-    "s194": [
-      "1. El apartamento de Arcueid.",
-      "2. El apartamento de Ciel-senpai.",
-      "3. ... ir al callejón."
-    ],
-    "s197": [
-      "1. ...... Ir a casa silenciosamente.",
-      "2. ...... ¡Revisar alrededor de la cama!",
-      "3. ...... ¿Qué hay acerca del interior del armario?"
-    ],
-    "s202": [
-      "1. Quiero saber acerca del gato.",
-      "2. Quiero preguntar acerca de los recientes incidentes.",
-      "3. Quiero preguntar acerca del día de ayer."
-    ],
-    "s209": [
-      "1. ...... Ir a casa silenciosamente.",
-      "2. ...... Me disculpo y entro.",
-      "3. ...... ¡Revisar el armario de Senpai!"
-    ],
-    "s214": [
-      "1. Respecto al asesino.",
-      "2. Respecto a la escuela.",
-      "3. Respecto a ayer."
-    ],
-    "s156": [
-      "1. Ir al apartamento de Arcueid.",
-      "2. Esperar en la cafetería.",
-      "3. Ir al parque.",
-      "4. Visitar la casa de Arihiko.",
-      "5. Ir al hospital Jinan.",
-      "6. Ir al apartamento de Ciel-senpai."
-    ],
-    "s158": [
-      "1. ¡Eeeht! ¡Lo haré pase lo que pase!",
-      "2. ¡No, necesito calmarme y regresar!"
-    ],
-    "s161": [
-      "1. Despedirse de Akira-chan.",
-      "2. Tener el almuerzo con Akira-chan."
-    ],
-    "s174": [
-      "1. ¡Cierto, debo estudiar para los exámenes!",
-      "2. ¡Muy bien, pospondré el estudio para mañana!"
-    ],
-    "s176": [
-      "1. ...... Me iré sin Senpai......",
-      "2. ...... Si uno bebe el veneno, entonces debe terminárselo."
-    ],
-    "s180": [
-      "1. Regresaré a la mansión.",
-      "2. No, andaré por las calles un poco más."
-    ],
-    "s183": [
-      "1. Ir a la calle principal.",
-      "2. A la intersección."
-    ],
-    "s184": [
-      "1. Ir a la calle principal.",
-      "2. A la intersección."
-    ],
-    "s185": [
-      "1. Ir a la calle principal.",
-      "2. A la intersección."
-    ],
-    "s520": [
-      "1. Voltear en dirección a Arcueid.",
-      "2. Correr delante del camión."
-    ],
-    "s524": [
-      "1. Experto",
-      "2. Principiante"
-    ],
-    "s525": [
-      "1. Experto",
-      "2. Principiante"
-    ],
-    "s526": [
-      "1. Experto",
-      "2. Principiante"
-    ],
-    "s527": [
-      "1. Bueno, ¿esto todavía no termina?",
-      "2. Bueno bueno, otra vez, ¿esto TODAVÍA no termina?"
-    ],
-    "s547": [
-      "1. Por alguna razón, no.",
-      "2. Por alguna razón, sí."
-    ],
-    "s534": [
-      "1. Quiero a Kohaku.",
-      "2. Quiero a Hisui.",
-      "3. Las quiero a ambas."
-    ]
-  },
   "images": {
     "word-subtitles": {
       "ganba_01": "Good luck, Ciel-sensei",
@@ -543,6 +295,254 @@
       "bg": "#ffffff"
     }
   ],
+  "choices": {
+    "s2": [
+      "1. Iré a la escuela.",
+      "2. Permaneceré en la mansión."
+    ],
+    "s3": [
+      "1. Iré al apartamento de Arcueid.",
+      "2. Iré al apartamento de Ciel-senpai.",
+      "3. Iré directo a la escuela.",
+      "4. ¿Quizás, invadiré la casa de Inui?"
+    ],
+    "s4": [
+      "1. Pacíficamente iré a la escuela.",
+      "2. Platicaré un poco más con Arcueid."
+    ],
+    "s5": [
+      "1. ... No debo dejarme llevar.",
+      "2. ... Quiero dejarme llevar."
+    ],
+    "s11": [
+      "1. Ir a la escuela con Akiha.",
+      "2. Ir a la escuela solo."
+    ],
+    "s15": [
+      "1. Pasaré por el Club de la Ceremonia del Té.",
+      "2. Ir directo a clases.",
+      "3. ¿Quizás, iré al patio?"
+    ],
+    "s22": [
+      "1. comer en la cafeteria!",
+      "2. tomar algo de Senpai en la habitación del té!",
+      "3. comer pacíficamente en el patio!"
+    ],
+    "s260": [
+      "1. comer en la cafeteria!",
+      "2. tomar algo de Senpai en la habitación del té!",
+      "3. comer pacificamente en el patio!"
+    ],
+    "s29": [
+      "1. Yo comeré el almuerzo con Akiha.",
+      "2. Yo comeré el almuerzo solo."
+    ],
+    "s39": [
+      "1. No entraré a la clase.",
+      "2. Entraré a la clase."
+    ],
+    "s43": [
+      "1. Pasar por la Habitación de la Ceremonia del Té.",
+      "2. Permanecer en el salón.",
+      "3. Ir directo a casa.",
+      "4. Salir a las calles."
+    ],
+    "s51": [
+      "1. Ir a casa con Akiha.",
+      "2. Ir a casa solo."
+    ],
+    "s53": [
+      "1. Permanecer en mi habitación.",
+      "2. Ir a la habitación de Akiha.",
+      "3. Platicar con Hisui.",
+      "4. Ir a la habitación de Kohaku-san."
+    ],
+    "s56": [
+      "1. ... Olvídalo... Moriré si no actuo precavidamente.",
+      "2. ... Sólo un poco no dolerá, ¿o sí?"
+    ],
+    "s248": [
+      "1. Los casos de asesinato que han estado sucediendo.",
+      "2. Las alucinaciones del fin del mundo.",
+      "3. Algo que estoy olvidando.",
+      "4. La exterminación del gato demonio en el edificio separado.",
+      "5. Dar un paseo en las calles nocturnas.",
+      "6. ... ¿Eh? ¿Otro sueño?"
+    ],
+    "s250": [
+      "1. Debe ser Arcueid.",
+      "2. Será Ciel-senpai.",
+      "3. Posiblemente sea Akiha.",
+      "4. ¿Acaso será Hisui?",
+      "5. Quizás es Kohaku-san.",
+      "6. ... por alguna razón aquella chica pasa por mi mente.",
+      "7. ¿Podrían ser Kohaku-san y Hisui?"
+    ],
+    "s401": [
+      "1. Es sólo otro día.",
+      "2. No, ¡es el día del festival cultural!",
+      "3. Es cierto... ¿el festival deportivo?"
+    ],
+    "s223": [
+      "1. El Abrumador Salón de Té 'Golpe Bajo.'",
+      "2. La Renta de Disfraces y Fotografía 'Marble Phantasm.'",
+      "3. La Misteriosa Sala de Cine 'Planetario.'"
+    ],
+    "s227": [
+      "1. Cuarto piso, salones de primer año.",
+      "2. Tercer piso, salones de segundo año.",
+      "3. Segundo piso, salones de tercer año."
+    ],
+    "s231": [
+      "1. ¡Debo ayudar a la clase!",
+      "2. De todas maneras, por ahora daré un paseo."
+    ],
+    "s91": [
+      "1. Será mejor que descanse en mi habitación.",
+      "2. Iré al bosque Nanaya.",
+      "3. Iré a la habitación de Akiha.",
+      "4. Quizás le ayudaré a Hisui.",
+      "5. Iré a ver a Kohaku-san.",
+      "6. Iré a asolearme al patio.",
+      "7. Iré a tomar el sol en el edificio separado.",
+      "8. Estoy aburrido de la mansión. ¡saldré afuera!"
+    ],
+    "s96": [
+      "1. ¡Aprovechar esta oportunidad!",
+      "2. ¡¿Esta oportunidad será la adecuada[line=4]?!"
+    ],
+    "s505": [
+      "1. ¡Atacar desde la sombra del árbol que cae......!",
+      "2. ¡¿Esta oportunidad será la adecuada[line=4]?!"
+    ],
+    "s507": [
+      "1. ¡...... tomar su cuello......!",
+      "2. ¡¿Esta oportunidad será la adecuada[line=4]?!"
+    ],
+    "s98": [
+      "1. ¡La siesta de Akiha tiene que terminar!",
+      "2. Momento... no es buena idea interrumpir una siesta."
+    ],
+    "s307": [
+      "1. ...... miro la sangre de mi dedo.",
+      "2. ...... niego con la cabeza con inquietud."
+    ],
+    "s113": [
+      "1. Dormir en mi habitación.",
+      "2. Ir a la habitación de Akiha.",
+      "3. Buscar a Hisui.",
+      "4. Ayudar a Kohaku-san.",
+      "5. Ir al edificio separado.",
+      "6. ¿Qué habrá en la habitación de Makihisa?"
+    ],
+    "s118": [
+      "1. ¡Ir por ello!",
+      "2. ¿Quizás no deba hacerlo...?"
+    ],
+    "s140": [
+      "1. ¡Comeré afuera!",
+      "2. Cenar en la mansión es más que suficiente."
+    ],
+    "s145": [
+      "1. El Restaurante Hindú Mesías.",
+      "2. Al Restaurante Móvil Chino Mark II.",
+      "3. Barbacoa en el Dai Teito del pueblo vecino."
+    ],
+    "s194": [
+      "1. El apartamento de Arcueid.",
+      "2. El apartamento de Ciel-senpai.",
+      "3. ... ir al callejón."
+    ],
+    "s197": [
+      "1. ...... Ir a casa silenciosamente.",
+      "2. ...... ¡Revisar alrededor de la cama!",
+      "3. ...... ¿Qué hay acerca del interior del armario?"
+    ],
+    "s202": [
+      "1. Quiero saber acerca del gato.",
+      "2. Quiero preguntar acerca de los recientes incidentes.",
+      "3. Quiero preguntar acerca del día de ayer."
+    ],
+    "s209": [
+      "1. ...... Ir a casa silenciosamente.",
+      "2. ...... Me disculpo y entro.",
+      "3. ...... ¡Revisar el armario de Senpai!"
+    ],
+    "s214": [
+      "1. Respecto al asesino.",
+      "2. Respecto a la escuela.",
+      "3. Respecto a ayer."
+    ],
+    "s156": [
+      "1. Ir al apartamento de Arcueid.",
+      "2. Esperar en la cafetería.",
+      "3. Ir al parque.",
+      "4. Visitar la casa de Arihiko.",
+      "5. Ir al hospital Jinan.",
+      "6. Ir al apartamento de Ciel-senpai."
+    ],
+    "s158": [
+      "1. ¡Eeeht! ¡Lo haré pase lo que pase!",
+      "2. ¡No, necesito calmarme y regresar!"
+    ],
+    "s161": [
+      "1. Despedirse de Akira-chan.",
+      "2. Tener el almuerzo con Akira-chan."
+    ],
+    "s174": [
+      "1. ¡Cierto, debo estudiar para los exámenes!",
+      "2. ¡Muy bien, pospondré el estudio para mañana!"
+    ],
+    "s176": [
+      "1. ...... Me iré sin Senpai......",
+      "2. ...... Si uno bebe el veneno, entonces debe terminárselo."
+    ],
+    "s180": [
+      "1. Regresaré a la mansión.",
+      "2. No, andaré por las calles un poco más."
+    ],
+    "s183": [
+      "1. Ir a la calle principal.",
+      "2. A la intersección."
+    ],
+    "s184": [
+      "1. Ir a la calle principal.",
+      "2. A la intersección."
+    ],
+    "s185": [
+      "1. Ir a la calle principal.",
+      "2. A la intersección."
+    ],
+    "s520": [
+      "1. Voltear en dirección a Arcueid.",
+      "2. Correr delante del camión."
+    ],
+    "s524": [
+      "1. Experto",
+      "2. Principiante"
+    ],
+    "s525": [
+      "1. Experto",
+      "2. Principiante"
+    ],
+    "s526": [
+      "1. Experto",
+      "2. Principiante"
+    ],
+    "s527": [
+      "1. Bueno, ¿esto todavía no termina?",
+      "2. Bueno bueno, otra vez, ¿esto TODAVÍA no termina?"
+    ],
+    "s547": [
+      "1. Por alguna razón, no.",
+      "2. Por alguna razón, sí."
+    ],
+    "s534": [
+      "1. Quiero a Kohaku.",
+      "2. Quiero a Hisui.",
+      "3. Las quiero a ambas."
+    ]
+  },
   "daily-messages": {
     "random": [
       {

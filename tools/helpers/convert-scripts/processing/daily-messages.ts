@@ -266,6 +266,7 @@ function processSingleScript(folder: string, filename: string) {
 		return
 	}
 	const gameJson = JSON.parse(fs.readFileSync(gameJsonPath, 'utf-8'))
+	delete gameJson['daily-messages']
 	gameJson['daily-messages'] = messages
 	fs.writeFileSync(gameJsonPath, JSON.stringify(gameJson, null, 2) + '\n')
 	return messages

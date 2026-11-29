@@ -1,5 +1,140 @@
 {
   "scripts-dir": "./scenes",
+  "images": {
+    "words": {
+      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fin`",
+      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`"
+    },
+    "dir": {
+      "": "./"
+    }
+  },
+  "scenario": {
+    "scenes": {
+      "s528": "Good luck, Ciel-sensei",
+      "s529": "A Story for the Evening",
+      "s530": "Crimson Moon",
+      "s531": "Red Demon God",
+      "s532": "Nanako-chan SOS!",
+      "s533": "Imogirisou",
+      "s534": "Flower of Thanatos",
+      "s535": "Hisui-chan, Inversion Inpulse!",
+      "s536": "The Tohno Family Con Game",
+      "s537": "Dawn",
+      "s543": "Drinking, Dreaming Moon"
+    }
+  },
+  "credits": [
+    {
+      "center": "[center][font=serif][i]企画/ 武内崇 奈須きのこ"
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif][i]原案/シナリオ/シナリオプログラム/",
+        "[right][font=serif][i]奈須きのこ"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]シナリオプログラムアシスタント/[hide]OKSG",
+        "[right][font=serif][i]OKSG"
+      ]
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif][i]キャラクターデザイン/原画/CG/",
+        "[right][font=serif][i]武内崇"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]CGアシスタント/[hide]みっち",
+        "[right][font=serif][i]ふみっち"
+      ]
+    },
+    {
+      "center": [
+        "[center][font=serif][i]背景/ [hide]九鬼護",
+        "[center][font=serif][i][hide]背景/[/] 九鬼護",
+        "[center][font=serif][i][hide]背景/[/] 武内崇"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif][i]プログラミング・大道具/",
+        "[center][font=serif][i]清兵衛"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif][i]作曲/編曲/サウンドエフェクト",
+        "[center][font=serif][i]KEITA HAGA"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]スペシャルサンクス/[left=8/]",
+        "[right][font=serif][i][left=8]高橋直樹",
+        "[right][font=serif][i][left=8]B46"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]スペシャルサンクス/[left=8/]",
+        "[right][font=serif][i][left=8]OKSG",
+        "[right][font=serif][i][left=8]SUBTLE",
+        "[right][font=serif][i][left=8]桐原小鳥",
+        "[right][font=serif][i][left=8]林羊子",
+        "[right][font=serif][i][size=80%](敬称略)"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]テストプレイ/[left=3/][left=12]上続 浩宜",
+        "[right][font=serif][i][left=12]EDF坂田",
+        "[right][font=serif][i][left=12]K-1",
+        "[right][font=serif][i][left=12]四天",
+        "[right][font=serif][i][left=12]でろっち",
+        "[right][font=serif][i][left=12]NOCKy"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]テストプレイ/[left=3/][left=12][size=80%]B46",
+        "[right][font=serif][i][left=12]御影",
+        "[right][font=serif][i][left=12]やまぐちたろう",
+        "[right][font=serif][i][left=12]山崎聖二[left=2/][size=80%](敬称略)",
+        "",
+        ""
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]テストプレイ/[left=15/]",
+        "[right][font=serif][i]ALL TYPE-MOON STAFF",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "center": "[center][font=serif][i]ゲームディレクター/[left=3/]奈須きのこ"
+    },
+    {
+      "center": "[center][font=serif][i]製作総指揮/[left=3/]武内崇"
+    },
+    {
+      "center": "[center][font=serif][i][left=5/]製作/[left=3/]TYPE-MOON"
+    },
+    {
+      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON All right reserved.",
+      "delay": 21500,
+      "bg": "#ffffff"
+    }
+  ],
   "choices": {
     "s2": [
       "１、学校に行く。",
@@ -248,141 +383,6 @@
       "３、二人を求める。"
     ]
   },
-  "images": {
-    "words": {
-      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fin`",
-      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`"
-    },
-    "dir": {
-      "": "./"
-    }
-  },
-  "scenario": {
-    "scenes": {
-      "s528": "Good luck, Ciel-sensei",
-      "s529": "A Story for the Evening",
-      "s530": "Crimson Moon",
-      "s531": "Red Demon God",
-      "s532": "Nanako-chan SOS!",
-      "s533": "Imogirisou",
-      "s534": "Flower of Thanatos",
-      "s535": "Hisui-chan, Inversion Inpulse!",
-      "s536": "The Tohno Family Con Game",
-      "s537": "Dawn",
-      "s543": "Drinking, Dreaming Moon"
-    }
-  },
-  "credits": [
-    {
-      "center": "[center][font=serif][i]企画/ 武内崇 奈須きのこ"
-    },
-    {
-      "center": [
-        "",
-        "[right][font=serif][i]原案/シナリオ/シナリオプログラム/",
-        "[right][font=serif][i]奈須きのこ"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif][i]シナリオプログラムアシスタント/[hide]OKSG",
-        "[right][font=serif][i]OKSG"
-      ]
-    },
-    {
-      "center": [
-        "",
-        "[right][font=serif][i]キャラクターデザイン/原画/CG/",
-        "[right][font=serif][i]武内崇"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif][i]CGアシスタント/[hide]みっち",
-        "[right][font=serif][i]ふみっち"
-      ]
-    },
-    {
-      "center": [
-        "[center][font=serif][i]背景/ [hide]九鬼護",
-        "[center][font=serif][i][hide]背景/[/] 九鬼護",
-        "[center][font=serif][i][hide]背景/[/] 武内崇"
-      ]
-    },
-    {
-      "top": [
-        "[left][font=serif][i]プログラミング・大道具/",
-        "[center][font=serif][i]清兵衛"
-      ]
-    },
-    {
-      "top": [
-        "[left][font=serif][i]作曲/編曲/サウンドエフェクト",
-        "[center][font=serif][i]KEITA HAGA"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif][i]スペシャルサンクス/[left=8/]",
-        "[right][font=serif][i][left=8]高橋直樹",
-        "[right][font=serif][i][left=8]B46"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif][i]スペシャルサンクス/[left=8/]",
-        "[right][font=serif][i][left=8]OKSG",
-        "[right][font=serif][i][left=8]SUBTLE",
-        "[right][font=serif][i][left=8]桐原小鳥",
-        "[right][font=serif][i][left=8]林羊子",
-        "[right][font=serif][i][size=80%](敬称略)"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif][i]テストプレイ/[left=3/][left=12]上続 浩宜",
-        "[right][font=serif][i][left=12]EDF坂田",
-        "[right][font=serif][i][left=12]K-1",
-        "[right][font=serif][i][left=12]四天",
-        "[right][font=serif][i][left=12]でろっち",
-        "[right][font=serif][i][left=12]NOCKy"
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif][i]テストプレイ/[left=3/][left=12][size=80%]B46",
-        "[right][font=serif][i][left=12]御影",
-        "[right][font=serif][i][left=12]やまぐちたろう",
-        "[right][font=serif][i][left=12]山崎聖二[left=2/][size=80%](敬称略)",
-        "",
-        ""
-      ]
-    },
-    {
-      "bottom": [
-        "[right][font=serif][i]テストプレイ/[left=15/]",
-        "[right][font=serif][i]ALL TYPE-MOON STAFF",
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
-      "center": "[center][font=serif][i]ゲームディレクター/[left=3/]奈須きのこ"
-    },
-    {
-      "center": "[center][font=serif][i]製作総指揮/[left=3/]武内崇"
-    },
-    {
-      "center": "[center][font=serif][i][left=5/]製作/[left=3/]TYPE-MOON"
-    },
-    {
-      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON All right reserved.",
-      "delay": 21500,
-      "bg": "#ffffff"
-    }
-  ],
   "daily-messages": {
     "random": [
       {
