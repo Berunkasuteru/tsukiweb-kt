@@ -39,5 +39,19 @@
     "dir": "./ru-hajnyj-omik-sempaja",
     "last-update": "2026-11-20",
     "fallback": "en-forte"
+  },
+  "zh-kid": {
+    "locale": "zh-CN",
+    "display-name": "🇨🇳 简体中文",
+    "dir": "./zh-kid",
+    "last-update": "2026-11-30",
+    "fallback": "jp"
+  },
+  "zh-tw-kid": {
+    "locale": "zh-TW",
+    "display-name": "🇨🇳 繁體中文",
+    "dir": "./zh-tw-kid",
+    "last-update": "2026-11-30",
+    "fallback": "jp"
   }
 }
