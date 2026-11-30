@@ -7,6 +7,7 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 import { logger } from '@tsukiweb/common/tools/utils/logger.ts'
 import { fullscripts, loadLangPreprocess, outputPathPrefix } from './fullscripts.ts'
+import { rawFixHelpers } from '@tsukiweb/common/tools/convert-scripts/raw_fixes.ts'
 
 const ENTRY_LABEL = 'select_message'
 const MSG_LINES = 9
@@ -256,8 +257,8 @@ export function extractDailyMessages(script: string, fix?: LineFix): DailyMessag
 
 function processSingleScript(folder: string, filename: string) {
 	let txt = fs.readFileSync(path.join(outputPathPrefix, folder, 'sources', filename), 'utf-8')
-	const { kt_raw_fixes, kt_daily_message_fixes: fix } = loadLangPreprocess(folder)
-	txt = kt_raw_fixes?.(txt) || txt
+	const { fullscript_fixes, daily_message_fixes: fix } = loadLangPreprocess(folder)
+	txt = fullscript_fixes?.(txt, rawFixHelpers) || txt
 	const messages = extractDailyMessages(txt, fix)
 
 	const gameJsonPath = path.join(outputPathPrefix, folder, 'game.json')

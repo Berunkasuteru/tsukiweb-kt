@@ -13,6 +13,7 @@ import { updateGameJsonWithChoices } from '../utils/choices_extractor.ts';
 import { isLogicLabel, isSceneLabel, processVarName } from './common.ts';
 import { addChoiceCondition, isCmd, processCondition } from '@tsukiweb/common/tools/convert-scripts/utils.ts';
 import { fullscripts, loadLangPreprocess, outputPathPrefix } from './fullscripts.ts';
+import { rawFixHelpers } from '@tsukiweb/common/tools/convert-scripts/raw_fixes.ts';
 
 const LOGIC_FILE = "logic"
 const GEN_CHOICES_JSON = true
@@ -547,8 +548,8 @@ function processSingleScript(folder: string, filename: string): [string, Record<
 	let txt = fs.readFileSync(fullscriptPath, 'utf-8')
 				.replaceAll('\n\t', '\n')
 				.replaceAll(/^select\s*(\r?\n([`"][^`"]*[`"],\s*\*\w+,\s*\r?\n)*([`"][^`"]*[`"],\s*\*\w+))$/gm, (m)=> m.replaceAll(/\r?\n/g, ' '))
-	const { kt_raw_fixes, block_fixes = {} } = loadLangPreprocess(folder)
-	txt = kt_raw_fixes?.(txt) || txt
+	const { fullscript_fixes, block_fixes = {} } = loadLangPreprocess(folder)
+	txt = fullscript_fixes?.(txt, rawFixHelpers) || txt
 	const tokens = parseScript(txt)
 	const blocks = splitBlocks(tokens, getBlockProps.bind(undefined,
 		new Map(Object.entries(block_fixes))

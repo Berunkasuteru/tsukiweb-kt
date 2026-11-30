@@ -13,6 +13,7 @@ import { fixContexts } from '../utils/context.ts';
 import { processVarName, isSceneLabel, preprocessRawScript } from './common.ts';
 import { isCmd, processCondition } from '@tsukiweb/common/tools/convert-scripts/utils.ts';
 import { fullscripts, loadLangPreprocess, outputPathPrefix } from './fullscripts.ts';
+import { rawFixHelpers } from '@tsukiweb/common/tools/convert-scripts/raw_fixes.ts';
 
 const outputDir = 'scenes'
 const limitScenes: string[] = [
@@ -592,8 +593,8 @@ function processSingleScript(folder: string, filename: string,
 				.replaceAll('\n\t', '\n')
 				.replaceAll(/^select\s*(\r?\n([`"][^`"]*[`"],\s*\*\w+,\s*\r?\n)*([`"][^`"]*[`"],\s*\*\w+))$/gm, (m)=> m.replaceAll(/\r?\n/g, ' '))
 	txt = preprocessRawScript(txt)
-	const { kt_raw_fixes, eroskip_pages = {}, block_fixes = {} } = loadLangPreprocess(folder)
-	txt = kt_raw_fixes?.(txt) || txt
+	const { fullscript_fixes, eroskip_pages = {}, block_fixes = {} } = loadLangPreprocess(folder)
+	txt = fullscript_fixes?.(txt, rawFixHelpers) || txt
 	const tokens = parseScript(txt)
 	
 	let blocks = splitBlocks(tokens, getBlockProps.bind(undefined,
