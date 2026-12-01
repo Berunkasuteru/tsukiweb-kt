@@ -5,7 +5,7 @@
 	min-height: 0;
 	overflow: hidden;
 	display: grid;
-	grid-template-columns: minmax(0, 1.25fr) minmax(300px, 1fr);
+	grid-template-columns: minmax(0, 1.25fr) minmax(calc(24rem + var(--extra-bleed)), 1fr);
 	gap: 1rem;
 	padding: var(--page-padding) 0 0 var(--page-padding);
 
