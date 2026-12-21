@@ -117,7 +117,7 @@ export class ScriptPlayer extends ScriptPlayerBase<LabelName, PointId, {},
         this._pointScenes = new Set(initContext.pointScenes ?? [])
 
         this.addEventListener('finish', ()=> {
-            if (!this.singleScene && !this.extra)
+            if (!this.singleScene && !this.extra && !this.history.empty)
                 this._canSave = true
         })
 
