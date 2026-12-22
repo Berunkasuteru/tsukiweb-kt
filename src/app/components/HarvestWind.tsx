@@ -1,5 +1,6 @@
 import { memo, useEffect, useRef } from "react"
 import styles from "./particles.module.scss"
+import { addOnPageVisibilityChange, removeOnPageVisibilityChange } from "@tsukiweb/common/utils/pageHide";
 
 const VARIANT_COUNT = 4
 const DEPTH_COUNT = 4
@@ -679,8 +680,8 @@ const HarvestWind = ({ active, still = false }: Props) => {
 		const syncActivity = () => setActiveRef.current?.(
 			active && !document.hidden && !(still && isCoarsePointer()))
 		syncActivity()
-		document.addEventListener("visibilitychange", syncActivity)
-		return () => document.removeEventListener("visibilitychange", syncActivity)
+		addOnPageVisibilityChange(syncActivity)
+		return ()=>removeOnPageVisibilityChange(syncActivity)
 	}, [active, still])
 
 	return (
