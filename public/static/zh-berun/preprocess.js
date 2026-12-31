@@ -6,7 +6,9 @@
  * @returns {string|null} the changed script, or null if no change was made
  */
 export function fullscript_fixes(text, helpers) {
-    return null;
+    // These unfinished sentences pause before the next line or sprite change.
+    // An em dash alone does not trigger clickstr.
+    return text.replace(/(?:慢悠悠地|更何况|慢慢地|说到底|再清楚不过|我忽然觉得|而祭典一结束)———$/gm, "$&@");
 }
 
 // The converter inserts @ immediately after clickstr characters. Finish the
